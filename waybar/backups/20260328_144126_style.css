@@ -1,0 +1,277 @@
+@define-color base     #c0c0c0;
+@define-color mantle   #f2e5bc;
+@define-color crust    #e8d8ac;
+@define-color surface0 #d5c4a1;
+@define-color surface1 #c4b090;
+@define-color overlay0 #7c6f64;
+@define-color text     #3c3836;
+@define-color subtext0 #7c6f64;
+@define-color blue     #458588;
+@define-color mauve    #b16286;
+@define-color red      #cc241d;
+@define-color green    #79740e;
+@define-color yellow   #d79921;
+@define-color peach    #d65d0e;
+
+* {
+    font-family: "Noto Sans", monospace;
+    font-size: 14px;
+}
+
+window#waybar {
+    background: rgba(192,192,192,1.00);
+    border-radius: 0px;
+    border: none;
+    color: @text;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+    background: transparent;
+    border-radius: 0;
+    padding: 2px 8px;
+    border: none;
+    min-height: 0;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 20px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 22px;
+}
+
+/* Arch icon */
+#custom-arch {
+    color: @blue;
+    padding: 0 10px 0 15px;
+}
+
+/* Workspaces */
+#workspaces {
+    background: transparent;
+}
+
+#workspaces button {
+    border-radius: 5px;
+    padding: 0px 4px;
+    min-width: 35px;
+    background: transparent;
+    color: @subtext0;
+    border: none;
+}
+
+#workspaces button:hover {
+    background: @surface0;
+    color: @text;
+}
+
+#workspaces button.active {
+    background: @blue;
+    color: @base;
+    animation: ws-active 3s ease infinite;
+}
+
+#workspaces button.urgent {
+    background: @red;
+    color: @base;
+}
+
+@keyframes ws-active {
+    0%  { background-color: #C0C0C0; }
+    50% { background-color: #C0C0C0; }
+    100%{ background-color: #abd290; }
+}
+
+/* Window title */
+#window {
+    color: @subtext0;
+    font-style: italic;
+}
+
+/* Clock */
+#clock {
+    color: @blue;
+    font-weight: bold;
+}
+
+/* System modules */
+#cpu {
+    color: @blue;
+}
+
+#memory {
+    color: @mauve;
+}
+
+#battery {
+    color: @green;
+}
+
+#battery.warning {
+    color: @yellow;
+}
+
+#battery.critical {
+    color: @red;
+}
+
+#battery.charging {
+    color: @green;
+}
+
+#network {
+    color: @blue;
+}
+
+#network.disconnected {
+    color: @red;
+}
+
+#pulseaudio {
+    color: @mauve;
+}
+
+#pulseaudio.muted {
+    color: @overlay0;
+}
+
+/* Tray */
+#tray {
+    color: @text;
+}
+
+/* Custom modules */
+#custom-weather {
+    color: @peach;
+}
+
+#custom-updates {
+    color: @subtext0;
+}
+
+#custom-updates.pending {
+    color: @yellow;
+}
+
+#custom-swaync {
+    color: @text;
+}
+
+#custom-power {
+    color: @red;
+}
+
+#custom-settings {
+    color: @subtext0;
+}
+
+/* Tooltip */
+tooltip {
+    background: @surface0;
+    border: 1px solid @overlay0;
+    border-radius: 8px;
+    color: @text;
+}
+
+tooltip label {
+    color: @text;
+}
+/* vswaybar:modpad */
+#clock, #cpu, #memory, #network, #pulseaudio, #battery, #tray,
+#custom-updates, #custom-weather, #custom-swaync, #custom-power, #custom-settings {
+    padding: 0 8px;
+}
+#custom-arch {
+    padding: 0 10px 0 15px;
+}

@@ -1,0 +1,221 @@
+@define-color base     #c0c0c0;
+@define-color basedark #818181;
+@define-color mantle   #f2e5bc;
+@define-color crust    #e8d8ac;
+@define-color surface0 #d5c4a1;
+@define-color surface1 #c4b090;
+@define-color overlay0 #7c6f64;
+@define-color text     #2A2A2A;
+@define-color subtext0 #7c6f64;
+@define-color blue     #458588;
+@define-color mauve    #b16286;
+@define-color red      #cc241d;
+@define-color shadow   #000000;
+@define-color shadow2  #808080;
+@define-color light    #ffffff;
+@define-color light2   #dfdfdf;
+
+* {
+    font-family: "W95FA", monospace;
+    font-size: 16px;
+}
+
+window#waybar {
+    background: @base;
+    color: @text;
+}
+
+/* Containers */
+.modules-left,
+.modules-center,
+.modules-right {
+    padding: 2px 0px 2px 0px;
+}
+
+.modules-left > *,
+.modules-center > *,
+.modules-right > * {
+  margin: 0 2px;
+}
+
+#custom-os_btn,
+#workspaces,
+#taskbar {
+    margin: 0px 2px;
+    padding: 0px 2px;
+}
+
+/* OS Button */
+#custom-os_btn {
+    padding: 6px 6px;
+    min-width: 16px;
+    background-image: url("/home/odeioportas/.config/waybar/images/pngaaa.com-2675611.png");
+  background-size: 22px 22px;
+    /* background-size: contain; */
+    background-repeat: no-repeat;
+    background-position: center;
+    border-top: 2px solid @light;
+    border-left: 2px solid @light;
+    border-right: 2px solid @shadow;
+    border-bottom: 2px solid @shadow;
+    box-shadow:
+        inset 1px 1px 0 @light2,
+        inset -1px -1px 0 @shadow2;
+}
+
+/* Workspaces */
+#workspaces button {
+    border-radius: 0;
+    margin-right: 2px;
+    min-width: 16px;
+    background: transparent;
+    color: @text;
+    border-top: 2px solid @light;
+    border-left: 2px solid @light;
+    border-right: 2px solid @shadow;
+    border-bottom: 2px solid @shadow;
+    box-shadow:
+        inset 1px 1px 0 @light2,
+        inset -1px -1px 0 @shadow2;
+        padding: 0 4px;
+font-size: 11px;
+}
+
+#workspaces button:hover {
+    background: @basedark;
+    color: @text;
+}
+
+#workspaces button.active {
+    background: @blue;
+    color: @base;
+}
+
+#workspaces button.urgent {
+    background: @red;
+    color: @base;
+}
+#taskbar {
+    /* margin: 4px 8px; */
+  margin-left: 0px;
+  color: white;
+  margin: 0 4px;
+  padding: 0;
+  min-height: 0;
+}
+#taskbar button {
+      margin-right: 2px;
+      font-size: 12px;
+
+    min-width: 0;        /* remove largura mínima gigante */
+    min-height: 0;
+
+    padding: 0 6px;      /* controla largura manualmente */
+
+    background: @base;
+    color: @text;
+
+    border-radius: 0;    /* win98 não tem borda arredondada */
+
+    border-top: 2px solid @light;
+    border-left: 2px solid @light;
+    border-right: 2px solid @shadow;
+    border-bottom: 2px solid @shadow;
+
+    box-shadow:
+        inset 1px 1px 0 @light2,
+        inset -1px -1px 0 @shadow2;
+
+        padding: 0 4px;
+    font-size: 11px; 
+}
+#taskbar button:hover {
+  background-color: @basedark;
+}
+
+
+/* Clock */
+#clock {
+    color: @text;
+    font-weight: normal;
+    padding: 0px 10px 0px 10px;
+    border-top: 2px solid @light;
+    border-left: 2px solid @light;
+    border-right: 2px solid @shadow;
+    border-bottom: 2px solid @shadow;
+    box-shadow:
+        inset 1px 1px 0 @light2,
+        inset -1px -1px 0 @shadow2;
+}
+
+/* Network */
+#network {
+    color: @text;
+    border-top: 2px solid @light;
+    border-left: 2px solid @light;
+    border-right: 2px solid @shadow;
+    border-bottom: 2px solid @shadow;
+    box-shadow:
+        inset 1px 1px 0 @light2,
+        inset -1px -1px 0 @shadow2;
+}
+
+#network.disconnected {
+    color: @red;
+}
+
+/* Audio */
+#pulseaudio {
+    color: @text;
+    border-top: 2px solid @light;
+    border-left: 2px solid @light;
+    border-right: 2px solid @shadow;
+    border-bottom: 2px solid @shadow;
+    box-shadow:
+        inset 1px 1px 0 @light2,
+        inset -1px -1px 0 @shadow2;
+}
+
+#pulseaudio.muted {
+    color: @overlay0;
+}
+
+/* Tray */
+#tray {
+    color: @text;
+    border-top: 2px solid @light;
+    border-left: 2px solid @light;
+    border-right: 2px solid @shadow;
+    border-bottom: 2px solid @shadow;
+    box-shadow:
+        inset 1px 1px 0 @light2,
+        inset -1px -1px 0 @shadow2;
+}
+
+#tray,
+#network,
+#pulseaudio,
+#custom-power {
+  margin: 0px 2px;
+  padding: 0px 4px;
+}
+
+
+/* Power */
+#custom-power {
+    color: @text;
+    min-width: 30px;
+    border-top: 2px solid @light;
+    border-left: 2px solid @light;
+    border-right: 2px solid @shadow;
+    border-bottom: 2px solid @shadow;
+    box-shadow:
+        inset 1px 1px 0 @light2,
+        inset -1px -1px 0 @shadow2;
+}
+
+/* Tooltip */
+tooltip {
+    background: @base;
+    color: @text;
+}

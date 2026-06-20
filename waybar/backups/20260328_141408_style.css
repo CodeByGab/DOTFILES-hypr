@@ -1,0 +1,193 @@
+@define-color base     #fff8f0;
+@define-color mantle   #ffe8d0;
+@define-color crust    #ffd8b8;
+@define-color surface0 #ffb87a;
+@define-color surface1 #ffa060;
+@define-color overlay0 #cc5500;
+@define-color text     #8b2500;
+@define-color subtext0 #cc5500;
+@define-color blue     #ff4500;
+@define-color mauve    #f44336;
+@define-color red      #f44336;
+@define-color green    #4caf50;
+@define-color yellow   #ff9800;
+@define-color peach    #ff6d00;
+
+* {
+    font-family: "Noto Sans", monospace;
+    font-size: 14px;
+}
+
+window#waybar {
+    background: rgba(255,248,240,0.25);
+    border-radius: 0px;
+    border: none;
+    color: @text;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+    background: transparent;
+    border-radius: 0;
+    padding: 2px 8px;
+    border: none;
+    min-height: 0;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 18px;
+}
+
+.modules-right {
+    padding-right: 22px;
+}
+
+/* Arch icon */
+#custom-arch {
+    color: @blue;
+    padding: 0 10px 0 15px;
+}
+
+/* Workspaces */
+#workspaces {
+    background: transparent;
+}
+
+#workspaces button {
+    border-radius: 4px;
+    padding: 0px 4px;
+    min-width: 35px;
+    background: transparent;
+    color: @subtext0;
+    border: none;
+}
+
+#workspaces button:hover {
+    background: @surface0;
+    color: @text;
+}
+
+#workspaces button.active {
+    background: @blue;
+    color: @base;
+    animation: ws-active 3s ease infinite;
+}
+
+#workspaces button.urgent {
+    background: @red;
+    color: @base;
+}
+
+@keyframes ws-active {
+    0%  { background-color: #ff4500; }
+    50% { background-color: #f44336; }
+    100%{ background-color: #abd290; }
+}
+
+/* Window title */
+#window {
+    color: @subtext0;
+    font-style: italic;
+}
+
+/* Clock */
+#clock {
+    color: @blue;
+    font-weight: bold;
+}
+
+/* System modules */
+#cpu {
+    color: @blue;
+}
+
+#memory {
+    color: @mauve;
+}
+
+#battery {
+    color: @green;
+}
+
+#battery.warning {
+    color: @yellow;
+}
+
+#battery.critical {
+    color: @red;
+}
+
+#battery.charging {
+    color: @green;
+}
+
+#network {
+    color: @blue;
+}
+
+#network.disconnected {
+    color: @red;
+}
+
+#pulseaudio {
+    color: @mauve;
+}
+
+#pulseaudio.muted {
+    color: @overlay0;
+}
+
+/* Tray */
+#tray {
+    color: @text;
+}
+
+/* Custom modules */
+#custom-weather {
+    color: @peach;
+}
+
+#custom-updates {
+    color: @subtext0;
+}
+
+#custom-updates.pending {
+    color: @yellow;
+}
+
+#custom-swaync {
+    color: @text;
+}
+
+#custom-power {
+    color: @red;
+}
+
+#custom-settings {
+    color: @subtext0;
+}
+
+/* Tooltip */
+tooltip {
+    background: @surface0;
+    border: 1px solid @overlay0;
+    border-radius: 8px;
+    color: @text;
+}
+
+tooltip label {
+    color: @text;
+}
+/* vswaybar:modpad */
+#clock, #cpu, #memory, #network, #pulseaudio, #battery, #tray,
+#custom-updates, #custom-weather, #custom-swaync, #custom-power, #custom-settings {
+    padding: 0 8px;
+}
+#custom-arch {
+    padding: 0 10px 0 15px;
+}

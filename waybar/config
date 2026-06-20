@@ -1,0 +1,94 @@
+{
+    "position": "top",
+    "height": 0,
+    "spacing": 0,
+    "margin-top": 0,
+    "margin-bottom": 0,
+    "margin-left": 0,
+    "margin-right": 0,
+    "modules-left": [
+        "custom/os_btn",
+        "hyprland/workspaces",
+        "wlr/taskbar"
+        // "hyprland/window"
+    ],
+    "modules-center": [
+        // "mpris"
+        "clock"
+    ],
+    "modules-right": [
+        "tray",
+        "network",
+        "pulseaudio",
+        // "clock",
+        "custom/power"
+    ],
+    "custom/os_btn": {
+      "format": " ",
+    },
+    "hyprland/workspaces": {
+        "format": "{id}",
+        "button-pad-v": 0,
+        "button-pad-h": 4,
+        "button-minw": 18
+    },
+    "hyprland/window": {
+        "format": "{}",
+        "max-length": 60,
+        "separate-outputs": true
+    },
+    "mpris": {
+      "format": "{player_icon} {title} - {artist}",
+      "format-paused": "⏸ {title}",
+      "player-icons": {
+         "spotify": "",
+         "vlc": "󰕼",
+         "default": "🎵"
+      },
+      "max-length": 40
+    },
+    "clock": {
+        "format": "{:%H:%M - %a | %d %b %Y}",
+        "timezone": "America/Sao_Paulo",
+        "locale": "pt_BR.UTF-8",
+        "tooltip": false
+    },
+    "network": {
+        "format-wifi": "󰤢 {bandwidthDownBits}",
+        "format-ethernet": "󰤢 {bandwidthDownBits}",
+        "format-disconnected": "󰤠 No Network",
+        "tooltip-format": "",
+        "on-click": "nm-connection-editor",
+        "interval": 5
+    },
+    "pulseaudio": {
+        "format": "{icon} {volume}%",
+        "format-muted": "󰝟 mute",
+        "format-icons": {
+            "default": [
+                "󰕿",
+                "󰖀",
+                "󰕾"
+            ]
+        },
+        "on-click": "pavucontrol",
+        "scroll-step": 5
+    },
+    "tray": {
+        "spacing": 8,
+        "icon-size": 14
+    },
+    "wlr/taskbar": {
+        "format": "{icon}",
+        "on-click": "activate",
+        "on-click-middle": "close",
+        "icon-size": 18,
+        "max-length": 10,
+        "tooltip": true
+    },
+    "custom/power": {
+        "format": "⏻",
+        "on-click": "wlogout -b 3 -c 20 -r 20 -L 400 -R 400 -T 200 -B 200 --protocol layer-shell",
+        "tooltip": false
+    },
+}
